@@ -6,8 +6,7 @@ builder.Services.AddOpenApi();
 
 // Registering IHttpClientFactory instead of instantiating HttpClient directly
 // avoids socket exhaustion under load
-builder.Services.AddHttpClient();
-
+  
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
