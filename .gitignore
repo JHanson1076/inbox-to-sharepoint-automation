@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+appsettings.json
+*.db
+*.log
+*.zip
+test*.txt
+ngrok.exe
